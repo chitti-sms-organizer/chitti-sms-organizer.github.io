@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chitti: Private SMS Organizer for Android</title>
+<meta name="description" content="Chitti sorts OTPs, bank messages, bills and spam on your phone. It has no internet permission.">
+<meta name="theme-color" content="#4f4bc8">
+<meta property="og:title" content="Chitti: Private SMS Organizer">
+<meta property="og:description" content="Sorts OTPs, bank messages, bills and spam on your phone. No internet permission.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="bar"><a class="brand" href="./"><img src="icon.svg" alt="">Chitti</a><a href="privacy.html">Privacy policy</a></div>
+    <div class="hero">
+      <div>
+        <h1>Your SMS inbox, sorted without the internet</h1>
+        <p>Chitti is an SMS app for Android, made for India. It puts OTPs, bank messages, bills and spam in their own tabs, all on your phone.</p>
+        <a class="get" href="https://github.com/chitti-sms-organizer/chitti-sms-organizer.github.io/releases/download/v1.0/Chitti-1.0.apk">Download Chitti 1.0</a>
+        <p class="fine">Free, 1.6 MB, no account. Needs Android 8.0 or newer and a phone with a SIM. <a href="#install">Read how to install it</a> first.</p>
+      </div>
+      <div class="inbox sorted" id="inbox">
+        <label class="switch">Sort with Chitti <input type="checkbox" role="switch" id="sort" checked></label>
+        <div class="tabs" role="group" aria-label="Show messages in">
+          <button aria-pressed="true" data-tab="">All</button><button aria-pressed="false" data-tab="personal">Personal</button><button aria-pressed="false" data-tab="otp">OTP</button><button aria-pressed="false" data-tab="money">Money</button><button aria-pressed="false" data-tab="updates">Updates</button><button aria-pressed="false" data-tab="spam">Spam</button>
+        </div>
+        <ul class="sms">
+          <li data-tab="otp"><b data-code="VM-MYBANK-S">My Bank</b><span>482913 is your OTP. Do not share it with anyone.</span></li>
+          <li data-tab="personal"><b data-code="+91 98000 00001">Amma</b><span>Reached home? Call me when you are free.</span></li>
+          <li data-tab="spam"><b data-code="AD-BIGSAL-P">Big Sale</b><span>Flat 70% off, today only! Shop now.</span></li>
+          <li data-tab="money"><b data-code="VM-MYBANK-S">My Bank</b><span>Rs 240 debited from a/c XX1234 at Tea House.</span></li>
+          <li data-tab="spam"><b data-code="+91 98000 00002">+91 98000 00002</b><span>Your account is blocked. Update KYC at this link now.</span><div class="scam">This may be a scam. Don't open its links.</div></li>
+          <li data-tab="money"><b data-code="JD-CTYPWR-S">City Power</b><span>Bill of Rs 1,180 is due on 28 Dec.</span></li>
+          <li data-tab="updates"><b data-code="VK-PARCEL-S">Parcel</b><span>Your order is out for delivery today.</span></li>
+        </ul>
+        <p class="made">Example messages. Names and numbers are made up.</p>
+      </div>
+    </div>
+  </div>
+</header>
+<main>
+  <section><div class="wrap">
+    <h2>What it does with your messages</h2>
+    <div class="does">
+      <div><h3>Shows where money went</h3><p>Finance adds up what you spent and received each month, by bank and account. It's an estimate from your bank messages.</p></div>
+      <div><h3>Reminds you about bills</h3><p>Chitti finds due dates in your messages and notifies you one or two days before. Mark a bill as paid and it stops.</p></div>
+      <div><h3>Copies your OTP</h3><p>The newest code sits at the top with a Copy button. You can clear codes older than a day.</p></div>
+      <div><h3>Warns about scams</h3><p>Messages that look like fraud get a clear warning. Chitti never hides or deletes them for you.</p></div>
+      <div><h3>Keeps the inbox yours</h3><p>Make your own groups, move a sender to another tab, block senders, and delete many messages at once.</p></div>
+      <div><h3>Moves with you</h3><p>Back up your SMS to a file and restore it on another phone. The file isn't encrypted, so keep it somewhere safe.</p></div>
+    </div>
+  </div></section>
+  <div class="proof"><div class="wrap">
+    <div>
+      <h2>No internet permission</h2>
+      <p>An Android app can only go online if it asks for internet permission. Chitti doesn't ask, so it can't send your messages to a server.</p>
+      <p>There are no ads, no tracking and no accounts. Sorting uses fixed rules, not AI.</p>
+      <p><a href="privacy.html">Read the privacy policy</a></p>
+    </div>
+    <dl>
+      <div><dt>SMS and MMS</dt><dd>To be your SMS app</dd></div>
+      <div><dt>Contacts</dt><dd>To show names. You can refuse</dd></div>
+      <div><dt>Phone state</dt><dd>To list your SIMs. You can refuse</dd></div>
+      <div><dt>Notifications</dt><dd>For new messages and bills. You can refuse</dd></div>
+      <div><dt>Run after restart</dt><dd>To keep checking for bills</dd></div>
+      <div class="none"><dt>Internet</dt><dd>Never asked for</dd></div>
+    </dl>
+  </div></div>
+  <section id="install"><div class="wrap">
+    <h2>Install it</h2>
+    <ol class="steps">
+      <li><h3>Download the file</h3><p>Use the button on this page. Don't install a copy that someone forwards to you.</p></li>
+      <li><h3>Open it</h3><p>Android asks whether your browser may install apps. Allow it for this install. You can turn it off again afterwards.</p></li>
+      <li><h3>Make Chitti your SMS app</h3><p>Open Chitti and follow the first screen. It then sorts the messages already on your phone.</p></li>
+    </ol>
+    <div class="trouble">
+      <h3>If Android stops you</h3>
+      <p><strong>Chitti can't become your SMS app:</strong> open Settings, Apps, Chitti, tap the three dots, choose Allow restricted settings, then try again. Android does this for apps from outside an app store.</p>
+      <p><strong>Play Protect blocks the install:</strong> scam apps often ask for SMS access too, so Google is strict. Please don't turn Play Protect off for Chitti.</p>
+      <p><strong>Want to check the file?</strong> Its SHA-256 is <code>0462a5fe8fea797dda009f777660fdf7677d5b4ff5c35da31495cf15e79379f5</code></p>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <h2>Good to know</h2>
+    <ul class="plain">
+      <li>Chitti handles SMS. It can't receive new RCS chats from Google Messages.</li>
+      <li>You can't reply to a group conversation.</li>
+      <li>Updates don't arrive by themselves. Check this page for new versions.</li>
+      <li>If you uninstall Chitti, your SMS stay on the phone.</li>
+    </ul>
+  </div></section>
+</main>
+<footer><div class="wrap"><a href="https://github.com/chitti-sms-organizer/chitti-sms-organizer.github.io/issues">Report a problem</a><a href="privacy.html">Privacy policy</a></div></footer>
+<script>
+const box = document.getElementById('inbox'), sort = document.getElementById('sort');
+const rows = [...box.querySelectorAll('.sms li')], tabs = [...box.querySelectorAll('.tabs button')];
+rows.forEach((r, i) => { r.style.viewTransitionName = 'sms' + i; r.name = r.querySelector('b').textContent; });
+let tab = '';
+function draw() {
+  box.classList.toggle('sorted', sort.checked);
+  tabs.forEach(t => t.setAttribute('aria-pressed', t.dataset.tab === tab));
+  rows.forEach(r => {
+    const b = r.querySelector('b');
+    b.textContent = sort.checked ? r.name : b.dataset.code;
+    r.hidden = sort.checked && tab !== '' && r.dataset.tab !== tab;
+  });
+}
+const change = () => document.startViewTransition ? document.startViewTransition(draw) : draw();
+sort.addEventListener('change', () => { tab = ''; change(); });
+tabs.forEach(t => t.addEventListener('click', () => { tab = t.dataset.tab; change(); }));
+</script>
+</body>
+</html>

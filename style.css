@@ -1,0 +1,87 @@
+:root { --indigo: #4f4bc8; --deep: #211c66; --lilac: #e6e4fa; --page: #fcfbff; --ink: #1f1b45; --soft: #56527a; --marigold: #ffc247; --warn: #8c1d18; --warnbg: #fbe1df; color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--indigo); text-underline-offset: .18em; }
+:focus-visible { outline: 3px solid var(--marigold); outline-offset: 3px; border-radius: 4px; }
+.wrap { width: min(68rem, 100% - 2.5rem); margin-inline: auto; }
+h1, h2, h3 { line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; margin: 0; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 750; }
+h3 { font-size: 1.2rem; letter-spacing: -.01em; }
+p { margin: .6rem 0 0; max-width: 62ch; }
+
+/* Top */
+.top { background: var(--indigo); color: #fff; }
+.top a { color: #fff; }
+.top :focus-visible { outline-color: #fff; }
+.bar { display: flex; justify-content: space-between; align-items: center; padding: 1.1rem 0; gap: 1rem; }
+.brand { display: flex; align-items: center; gap: .6rem; font-weight: 750; font-size: 1.25rem; text-decoration: none; }
+.brand img { width: 2.1rem; height: 2.1rem; border-radius: .6rem; box-shadow: 0 0 0 1.5px #ffffff66; }
+.hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: 3.5rem; align-items: start; padding: 3.5rem 0 0; }
+.hero h1 { font-size: clamp(2.5rem, 6.2vw, 4.4rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.02; }
+.hero p { font-size: 1.2rem; margin-top: 1.3rem; max-width: 34ch; }
+.hero .fine { font-size: 1rem; color: #e6e4fa; max-width: 40ch; }
+.get { display: inline-block; margin-top: 1.8rem; padding: .95rem 1.6rem; border-radius: 999px; background: var(--marigold); font-weight: 700; text-decoration: none; }
+.top a.get { color: var(--ink); }
+.get:hover { background: #ffd27a; }
+
+/* The inbox you can try */
+.inbox { background: var(--page); color: var(--ink); border-radius: 28px 28px 0 0; padding: 1.2rem 1rem 1.6rem; min-height: 35rem; }
+.switch { display: flex; align-items: center; justify-content: space-between; padding: 0 .4rem; font-weight: 700; font-size: 1.1rem; cursor: pointer; }
+.switch input { appearance: none; margin: 0; width: 3.3rem; height: 1.9rem; border-radius: 99px; background: #777394; position: relative; cursor: pointer; transition: background .2s; }
+.switch input::before { content: ""; position: absolute; width: 1.4rem; height: 1.4rem; margin: .25rem; border-radius: 50%; background: #fff; transition: translate .2s; }
+.switch input:checked { background: var(--indigo); }
+.switch input:checked::before { translate: 1.4rem 0; }
+.inbox :focus-visible { outline-color: var(--deep); }
+.tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1rem 0 .8rem; }
+.tabs button { font: inherit; font-size: .95rem; min-height: 2.5rem; padding: .3rem .85rem; border: 0; border-radius: 99px; background: var(--lilac); color: var(--deep); cursor: pointer; }
+.tabs button[aria-pressed=true] { background: var(--indigo); color: #fff; font-weight: 650; }
+.inbox:not(.sorted) .tabs { visibility: hidden; }
+.sms { list-style: none; margin: 0; padding: 0; }
+.sms li { padding: .65rem .4rem; border-top: 1px solid #dddaf0; line-height: 1.4; }
+.sms li:first-child { border-top: 0; }
+.sms li[hidden] { display: none; }
+.sms b { display: block; font-weight: 700; }
+.sms span { color: var(--soft); font-size: .97rem; }
+.sms .scam { display: none; margin-top: .35rem; padding: .35rem .7rem; border-radius: 8px; background: var(--warnbg); color: var(--warn); font-size: .92rem; font-weight: 600; }
+.sorted .sms .scam { display: block; }
+.hero .inbox .made { max-width: none; margin-top: .6rem; font-size: .9rem; color: var(--soft); padding: 0 .4rem; }
+
+/* Sections */
+section { padding: 5rem 0 0; }
+.does { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 2rem; }
+.does p, .steps p { color: var(--soft); }
+.proof { margin-top: 5rem; padding: 4rem 0; background: var(--lilac); }
+.proof .wrap { display: grid; grid-template-columns: 1fr 1.15fr; gap: 3.5rem; }
+dl { margin: 0; }
+dl div { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; padding: .7rem 0; border-top: 1px solid #c5c1ec; }
+dt { font-weight: 650; }
+dd { margin: 0; color: #46416e; }
+dl .none { border-top: 3px solid var(--indigo); }
+dl .none dt, dl .none dd { color: var(--deep); font-weight: 750; }
+.steps { margin: 2rem 0 0; padding: 0; list-style: none; counter-reset: s; max-width: 46rem; }
+.steps li { counter-increment: s; position: relative; padding: 0 0 1.7rem 3.6rem; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: -.25rem; width: 2.3rem; height: 2.3rem; border-radius: 50%; background: var(--deep); color: #fff; font-weight: 700; display: grid; place-items: center; }
+.trouble { max-width: 46rem; border-left: 4px solid var(--marigold); padding-left: 1.4rem; }
+.trouble p { color: var(--soft); }
+code { font-size: .88em; overflow-wrap: anywhere; }
+.plain { padding-left: 1.2rem; max-width: 62ch; }
+.plain li { margin-top: .5rem; }
+footer { margin-top: 5rem; padding: 2rem 0 3rem; border-top: 1px solid #dddaf0; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content: space-between; }
+
+/* Privacy page */
+.doc { padding: 3rem 0 0; max-width: 44rem; }
+.doc h1 { font-size: clamp(2.2rem, 6vw, 3.2rem); font-weight: 800; }
+.doc h2 { font-size: 1.45rem; margin-top: 2.6rem; }
+.doc .lead { font-size: 1.2rem; }
+
+@media (max-width: 54rem) {
+  .hero, .proof .wrap, .does { grid-template-columns: 1fr; }
+  .hero { gap: 2.5rem; padding-top: 2rem; }
+  .does { gap: 1.8rem; }
+  .proof .wrap { gap: 2rem; }
+  section { padding-top: 3.5rem; } .proof { margin-top: 3.5rem; padding: 3rem 0; }
+}
+@media (max-width: 30rem) { dl div { grid-template-columns: 1fr; gap: 0; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; } }
